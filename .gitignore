@@ -1,0 +1,10 @@
+# Python gereksizleri
+venv/
+__pycache__/
+*.pyc
+*.db
+
+# React Native gereksizleri (Burası 200MB tutar, sakın yükleme)
+node_modules/
+.expo/
+npm-debug.log
